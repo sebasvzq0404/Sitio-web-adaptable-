@@ -1,0 +1,90 @@
+/* estilos.css */
+
+:root {
+  --color-fondo: #f5f7fa;
+  --color-primario: #003366;
+  --color-texto: #333;
+  --color-secundario: #ffffff;
+  --color-boton: #0059b3;
+  --color-boton-hover: #004080;
+  --fuente: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-fondo: #121212;
+    --color-primario: #66ccff;
+    --color-texto: #e0e0e0;
+    --color-secundario: #1e1e1e;
+    --color-boton: #3399ff;
+    --color-boton-hover: #007acc;
+  }
+}
+
+body {
+  font-family: var(--fuente);
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: var(--color-primario);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header a {
+  color: #cce6ff;
+  text-decoration: none;
+}
+
+.foto-perfil img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-bottom: 10px;
+}
+
+section {
+  background-color: var(--color-secundario);
+  margin: 30px auto;
+  padding: 30px;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+  color: var(--color-primario);
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.boton {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: var(--color-boton);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.boton:hover {
+  background-color: var(--color-boton-hover);
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  margin: 40px 0 20px;
+  color: #777;
+}
